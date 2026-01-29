@@ -1,0 +1,157 @@
+﻿* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Georgia', serif;
+}
+
+body {
+    background-color: #f8e2eb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.invitation-container {
+    background-image: url('../img/fondoXV.jpeg');
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    max-width: 500px;
+    outline: 5px solid #d4af37;
+    border-radius: 5px;
+    padding: 40px 30px;
+    text-align: center;
+    color: #a64b6c;
+}
+
+.invitation-header h1 {
+    font-size: 3rem;
+    font-style: italic;
+    letter-spacing: 2px;
+    margin-bottom: 5px;
+}
+
+.invitation-header h2 {
+    font-size: 2.5rem;
+    letter-spacing: 1px;
+    margin-bottom: 25px;
+}
+
+.event-message {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 35px;
+    padding: 0 20px;
+}
+
+.event-details {
+    margin-bottom: 35px;
+}
+
+.date-section {
+    margin-bottom: 20px;
+}
+
+.month {
+    font-size: 1.5rem;
+    letter-spacing: 3px;
+    border-bottom: 2px solid #d4af37;
+    padding-bottom: 5px;
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+.day-hour {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin-top: 10px;
+}
+
+.day {
+    font-size: 4rem;
+    font-weight: bold;
+}
+
+.weekday-hour {
+    font-size: 1.2rem;
+    line-height: 1.5;
+}
+
+.location {
+    font-size: 1.2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+    .location i {
+        font-size: 1.5rem;
+        color: #d4af37;
+    }
+
+.action-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 25px;
+    padding: 0 20px;
+}
+
+.btn {
+    padding: 12px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    border: 1px solid transparent;
+}
+
+    .btn:hover {
+        border-color: #d4af37;
+        transform: translateY(-3px);
+    }
+
+.whatsapp-btn {
+    background-color: #f8bbd0;
+    color: white;
+}
+
+.location-btn {
+    background-color: #f8bbd0;
+    color: white;
+}
+
+.btn i {
+    margin-right: 8px;
+}
+
+.invitation-footer {
+    font-size: 1.2rem;
+    font-style: italic;
+    color: #d4af37;
+}
+
+@media (max-width: 480px) {
+    .invitation-header h1 {
+        font-size: 2.2rem;
+    }
+
+    .invitation-header h2 {
+        font-size: 1.8rem;
+    }
+
+    .event-message {
+        font-size: 1rem;
+    }
+
+    .day {
+        font-size: 3rem;
+    }
+}
